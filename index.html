@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="forest">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhura Jadhav — Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Fonts: IBM Plex Sans & Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Progress bar -->
+    <div class="scroll-progress"><div class="scroll-progress__bar" id="scrollBar"></div></div>
+
+    <!-- Navigation -->
+    <nav id="siteNav">
+        <div class="logo">
+            <svg viewBox="0 0 100 100" class="logo-svg">
+                <rect x="10" y="10" width="30" height="30" fill="currentColor"/>
+                <rect x="50" y="50" width="30" height="30" fill="currentColor"/>
+                <rect x="50" y="10" width="10" height="10" fill="currentColor"/>
+                <rect x="10" y="50" width="10" height="10" fill="currentColor"/>
+            </svg>
+            <span>MADHURA.</span>
+        </div>
+
+        <ul id="navLinks">
+            <li><a href="#home" class="nav-link active">/home</a></li>
+            <li><a href="#about" class="nav-link">/about</a></li>
+            <li><a href="#skills" class="nav-link">/skills</a></li>
+            <li><a href="#education" class="nav-link">/education</a></li>
+            <li><a href="#projects" class="nav-link">/projects</a></li>
+            <li><a href="#certificates" class="nav-link">/certificates</a></li>
+            <li><a href="#contact" class="nav-link">/contact</a></li>
+        </ul>
+
+        <div class="nav-controls">
+            <!-- Theme Toggle Drawer -->
+            <div class="theme-menu">
+                <button class="theme-btn" id="themeBtn" aria-label="Switch Theme">
+                    <i class="fa-solid fa-palette"></i>
+                </button>
+                <div class="theme-dropdown" id="themeDropdown">
+                    <button class="theme-opt active" data-val="forest">
+                        <span class="dot forest"></span> Forest
+                    </button>
+                    <button class="theme-opt" data-val="purple">
+                        <span class="dot purple"></span> Lavender
+                    </button>
+                    <button class="theme-opt" data-val="crimson">
+                        <span class="dot crimson"></span> Hacker
+                    </button>
+                </div>
+            </div>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-brutalist">
+        <div class="hero-left">
+            <div class="hero-nav-slanted">
+                <a href="#about" class="slant-link">/ABOUT</a>
+                <a href="#contact" class="slant-link">/CONTACT</a>
+            </div>
+            <p class="hero-greeting">Hello this is,</p>
+            <h1 class="hero-title">
+                MADHURA<br>JADHAV
+            </h1>
+            <p class="hero-subtitle">
+                Computer Engineering student and creative web developer based in Maharashtra, India. Solving real-world problems one project at a time.
+            </p>
+            <div class="hero-actions-brutalist">
+                <a href="#projects" class="btn-brutalist btn-brutalist--primary">
+                    <span>View Projects</span> <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="resume.pdf" class="btn-brutalist btn-brutalist--secondary" download>
+                    <i class="fa-solid fa-arrow-down"></i> Download Resume
+                </a>
+            </div>
+            <div class="hero-scroller">
+                <span class="scroll-tag">Page | 01</span>
+                <span class="dot-sep">&middot;</span>
+                <span class="scroll-text">Scroll to explore</span>
+                <i class="fa-solid fa-arrow-down bounce-icon"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+        <p class="section-eyebrow">01 / ABOUT</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+            <div class="about-bio">
+                <div class="bio-card">
+                    <p>
+                        Hello! I'm <strong>Madhura Jadhav</strong>, a passionate Computer Engineering student with a strong interest in Web Development, Software Engineering, and Embedded Systems. I enjoy creating responsive, user-friendly, and visually outstanding websites while expanding my knowledge of modern web technologies.
+                    </p>
+                    <p>
+                        I have a solid foundation in <strong>HTML, CSS, JavaScript, and Python</strong>. I enjoy solving real-world problems through clean code, structured design, and creative solutions.
+                    </p>
+                    <p>
+                        My portfolio spans web development and IoT hardware projects, such as an <strong>Automatic Hand Sanitizer System</strong>. I believe in continuous learning, teamwork, and developing innovative solutions that make a positive impact.
+                    </p>
+                </div>
+
+                <div class="languages-card">
+                    <div class="lang-row lang-header">
+                        <i class="fa-solid fa-language"></i> LANGUAGES
+                    </div>
+                    <div class="lang-row">English</div>
+                    <div class="lang-row">Hindi</div>
+                    <div class="lang-row">Marathi</div>
+                </div>
+            </div>
+
+            <div class="about-focus">
+                <div class="focus-card">
+                    <h3>My Core Focus</h3>
+                    <ul class="focus-list">
+                        <li>
+                            <div class="focus-icon"><i class="fa-solid fa-code"></i></div>
+                            <div class="focus-text">
+                                <strong>Web Engineering</strong>
+                                <span>Developing modern, highly responsive frontend layouts.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="focus-icon"><i class="fa-solid fa-microchip"></i></div>
+                            <div class="focus-text">
+                                <strong>IoT Systems</strong>
+                                <span>Programming hardware chips and microcontrollers.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="focus-icon"><i class="fa-solid fa-brain"></i></div>
+                            <div class="focus-text">
+                                <strong>Problem Solving</strong>
+                                <span>Applying DSA paradigms to resolve complex challenges.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="stat-grid">
+                    <div class="stat-box">
+                        <span class="stat-value" data-count="7">0</span>
+                        <span class="stat-label">Core Techs</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" data-count="3">0</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" data-count="4">0</span>
+                        <span class="stat-label">Certificates</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value" data-count="2028">0</span>
+                        <span class="stat-label">Graduation Year</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+        <p class="section-eyebrow">02 / SKILLS</p>
+        <h2 class="section-title">Technical Expertise</h2>
+
+        <div class="skills-grid-brutalist">
+            <!-- HTML5 -->
+            <div class="skill-card-brutalist">
+                <div class="skill-header">
+                    <i class="fa-brands fa-html5 skill-icon"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <p class="skill-desc">Semantic markup, SEO optimization, and web accessibility standards.</p>
+                <div class="skill-bar-brutalist"><span style="--level: 70%"></span></div>
+                <span class="skill-pct">70%</span>
+            </div>
+
+            <!-- CSS3 -->
+            <div class="skill-card-brutalist">
+                <div class="skill-header">
+                    <i class="fa-brands fa-css3-alt skill-icon"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <p class="skill-desc">Flexbox, Grid layouts, custom animations, transitions, and responsive design systems.</p>
+                <div class="skill-bar-brutalist"><span style="--level: 65%"></span></div>
+                <span class="skill-pct">65%</span>
+            </div>
+
+            <!-- JS -->
+            <div class="skill-card-brutalist">
+                <div class="skill-header">
+                    <i class="fa-brands fa-js skill-icon"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <p class="skill-desc">DOM manipulation, ES6 syntax, asynchronous actions, and interactive frontend logic.</p>
+                <div class="skill-bar-brutalist"><span style="--level: 30%"></span></div>
+                <span class="skill-pct">30%</span>
+            </div>
+
+            <!-- Python -->
+            <div class="skill-card-brutalist">
+                <div class="skill-header">
+                    <i class="fa-brands fa-python skill-icon"></i>
+                    <h3>Python</h3>
+                </div>
+                <p class="skill-desc">Data structures, automation scripting, and core algorithmic solutions.</p>
+                <div class="skill-bar-brutalist"><span style="--level: 15%"></span></div>
+                <span class="skill-pct">15%</span>
+            </div>
+
+            <!-- Java -->
+            <div class="skill-card-brutalist">
+                <div class="skill-header">
+                    <i class="fa-brands fa-java skill-icon"></i>
+                    <h3>Java</h3>
+                </div>
+                <p class="skill-desc">Object-oriented architecture, clean code paradigms, and software development.</p>
+                <div class="skill-bar-brutalist"><span style="--level: 30%"></span></div>
+                <span class="skill-pct">30%</span>
+            </div>
+
+            <!-- DSA -->
+            <div class="skill-card-brutalist">
+                <div class="skill-header">
+                    <i class="fa-solid fa-gears skill-icon"></i>
+                    <h3>Data Structures &amp; Algorithms</h3>
+                </div>
+                <p class="skill-desc">Algorithmic complexity, logic paradigms, and optimized problem solving.</p>
+                <div class="skill-bar-brutalist"><span style="--level: 45%"></span></div>
+                <span class="skill-pct">45%</span>
+            </div>
+
+            <!-- SQL -->
+            <div class="skill-card-brutalist">
+                <div class="skill-header">
+                    <i class="fa-solid fa-database skill-icon"></i>
+                    <h3>SQL</h3>
+                </div>
+                <p class="skill-desc">Relational databases, queries, schema design, and data storage mechanics.</p>
+                <div class="skill-bar-brutalist"><span style="--level: 35%"></span></div>
+                <span class="skill-pct">35%</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="reveal">
+        <p class="section-eyebrow">03 / EDUCATION</p>
+        <h2 class="section-title">Academic Timeline</h2>
+
+        <div class="timeline-brutalist">
+            <!-- 3rd Year (Current) -->
+            <div class="timeline-item-brutalist">
+                <div class="timeline-meta">
+                    <span class="timeline-tag">Current</span>
+                    <span class="timeline-duration">2026 &ndash; 2027</span>
+                </div>
+                <div class="timeline-card-brutalist">
+                    <h3>3rd Year of Engineering</h3>
+                    <h4 class="accent-text">Computer Engineering</h4>
+                    <p class="college-name">Padmabhushan Vasantdada Patil Pratishthan's College of Engineering &amp; Visual Arts</p>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+
+            <!-- 2nd Year (Completed) -->
+            <div class="timeline-item-brutalist">
+                <div class="timeline-meta">
+                    <span class="timeline-tag">Completed</span>
+                    <span class="timeline-duration">2025 &ndash; 2026</span>
+                </div>
+                <div class="timeline-card-brutalist">
+                    <h3>2nd Year of Engineering</h3>
+                    <h4 class="accent-text">Computer Engineering</h4>
+                    <p class="college-name">Padmabhushan Vasantdada Patil Pratishthan's College of Engineering &amp; Visual Arts</p>
+                    <div class="cgpa-badges">
+                        <span class="cgpa-badge"><strong>Semester 3:</strong> 7.6 CGPA</span>
+                        <span class="cgpa-badge"><strong>Semester 4:</strong> 7.7 CGPA</span>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+
+            <!-- 1st Year (Completed) -->
+            <div class="timeline-item-brutalist">
+                <div class="timeline-meta">
+                    <span class="timeline-tag">Completed</span>
+                    <span class="timeline-duration">2024 &ndash; 2025</span>
+                </div>
+                <div class="timeline-card-brutalist">
+                    <h3>1st Year of Engineering</h3>
+                    <h4 class="accent-text">Computer Engineering</h4>
+                    <p class="college-name">Padmabhushan Vasantdada Patil Pratishthan's College of Engineering &amp; Visual Arts</p>
+                    <div class="cgpa-badges">
+                        <span class="cgpa-badge"><strong>Semester 1:</strong> 7.5 CGPA</span>
+                        <span class="cgpa-badge"><strong>Semester 2:</strong> 7.6 CGPA</span>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Academics Summary Section -->
+        <div class="academics-summary-card">
+            <div class="academics-header">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>Academics &amp; Semester Scores</h3>
+            </div>
+            <div class="cgpa-grid">
+                <div class="cgpa-box">
+                    <span class="sem-label">SEMESTER 1</span>
+                    <span class="cgpa-value">7.5</span>
+                </div>
+                <div class="cgpa-box">
+                    <span class="sem-label">SEMESTER 2</span>
+                    <span class="cgpa-value">7.6</span>
+                </div>
+                <div class="cgpa-box">
+                    <span class="sem-label">SEMESTER 3</span>
+                    <span class="cgpa-value">7.6</span>
+                </div>
+                <div class="cgpa-box">
+                    <span class="sem-label">SEMESTER 4</span>
+                    <span class="cgpa-value">7.7</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+        <p class="section-eyebrow">04 / WORK</p>
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="projects-grid-brutalist">
+            <!-- Project 1 -->
+            <div class="project-card-brutalist">
+                <div class="project-index">01</div>
+                <div class="project-content">
+                    <h3>Portfolio Website</h3>
+                    <p class="project-description">A fully responsive, high-performance personal portfolio website using standard vanilla technologies with advanced custom layouts, typography, and interactive terminals.</p>
+                    <div class="project-footer">
+                        <div class="project-tags-brutalist">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="proj-btn" aria-label="View Source"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="proj-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card-brutalist">
+                <div class="project-index">02</div>
+                <div class="project-content">
+                    <h3>Automatic Hand Sanitizer</h3>
+                    <p class="project-description">An IoT-based automatic touch-free hand sanitizer dispenser system built with microcontroller programming, sensor integration, and efficient fluid control systems.</p>
+                    <div class="project-footer">
+                        <div class="project-tags-brutalist">
+                            <span>IoT</span>
+                            <span>C++</span>
+                            <span>Hardware</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="proj-btn" aria-label="View Project"><i class="fa-solid fa-microchip"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card-brutalist">
+                <div class="project-index">03</div>
+                <div class="project-content">
+                    <h3>PathForge</h3>
+                    <p class="project-description">A higher education roadmap generator designed to help students outline, track, and visualize their academic progression paths throughout their university degrees.</p>
+                    <div class="project-footer">
+                        <div class="project-tags-brutalist">
+                            <span>Java</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="proj-btn" aria-label="View Source"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="proj-btn" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="reveal">
+        <p class="section-eyebrow">05 / ACHIEVEMENTS</p>
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="certificates-container">
+            <!-- Cert 1 -->
+            <div class="cert-item-brutalist">
+                <div class="cert-icon-box">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>NPTEL Certificate Course</h3>
+                    <p>Standardized computer engineering course completion certificate.</p>
+                </div>
+                <a href="#" class="cert-link" aria-label="View Certificate"><i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="cert-item-brutalist">
+                <div class="cert-icon-box">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>TechGyanathon &mdash; Raven's Rebuttal</h3>
+                    <p>Technical event &amp; debate competition achievement certificate.</p>
+                </div>
+                <a href="#" class="cert-link" aria-label="View Certificate"><i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="cert-item-brutalist">
+                <div class="cert-icon-box">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>Code Heist</h3>
+                    <p>Competitive coding and algorithmic hackathon accomplishment certificate.</p>
+                </div>
+                <a href="#" class="cert-link" aria-label="View Certificate"><i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+
+            <!-- Cert 4 -->
+            <div class="cert-item-brutalist">
+                <div class="cert-icon-box">
+                    <i class="fa-solid fa-puzzle-piece"></i>
+                </div>
+                <div class="cert-info">
+                    <h3>Gotham Tech &mdash; The Riddler's Trail</h3>
+                    <p>Technical problem-solving and logic-based challenge certificate.</p>
+                </div>
+                <a href="#" class="cert-link" aria-label="View Certificate"><i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+        <p class="section-eyebrow">06 / CONNECT</p>
+        <h2 class="section-title">Get In Touch</h2>
+
+        <div class="contact-card-brutalist">
+            <div class="contact-info-grid">
+                <a href="mailto:madhujadhav1806@gmail.com" class="contact-link-brutalist">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="contact-details">
+                        <span class="label">Email</span>
+                        <span class="value">madhujadhav1806@gmail.com</span>
+                    </div>
+                </a>
+
+                <a href="tel:+919969285323" class="contact-link-brutalist">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-details">
+                        <span class="label">Phone</span>
+                        <span class="value">+91 9969285323</span>
+                    </div>
+                </a>
+
+                <div class="contact-link-brutalist non-interactive">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-details">
+                        <span class="label">Location</span>
+                        <span class="value">Maharashtra, India</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-row-brutalist">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/madhuraa__18?igsh=NDZ6eDl6dWU5bGJr" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-brutalist">
+        <p>&copy; 2026 Madhura Jadhav. Designed in Cyber Brutalist layout. All rights reserved.</p>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top-brutalist" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
